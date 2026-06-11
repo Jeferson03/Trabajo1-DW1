@@ -14,3 +14,7 @@ input,select,textarea{
 button{
     padding:10px;
 }
+form label:first-child {
+    padding-top: 10px;
+}
+
