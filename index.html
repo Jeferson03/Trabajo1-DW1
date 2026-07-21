@@ -1,82 +1,185 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="author" content="Jeferson Garcia Angel">
-<meta name="description" content="Registro de clientes para FitnessPro">
-<title>FitnessPro - Registro de Clientes</title>
-<link rel="stylesheet" href="styles.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jeferson Garcia Angel">
+    <meta name="description" content="Registro de clientes FitnessPro">
+
+    <title>FitnessPro</title>
+
+    <link rel="stylesheet" href="styles.css">
+
 </head>
+
 <body>
 
-<header>
-    <h1>FitnessPro</h1>
-    <a href="about.html">Acerca de</a>
-</header>
+    <header>
 
-<form id="formCliente">
-    <label>Nombre:</label>
-    <input type="text" id="nombre">
+        <h1>FitnessPro</h1>
 
-    <label>Correo:</label>
-    <input type="email" id="correo">
+        <a href="about.html">Acerca de</a>
 
-    <label>Contraseña:</label>
-    <input type="password" id="password">
+    </header>
 
-    <label>Edad:</label>
-    <input type="number" id="edad">
+    <main>
 
-    <label>Nivel de energía:</label>
-    <input type="range" id="energia" min="0" max="100">
+        <form id="formCliente">
 
-    <label>Fecha de inscripción:</label>
-    <input type="date" id="fecha">
+            <h2>Registro de Clientes</h2>
 
-    <label>
-        <input type="checkbox" id="terminos">
-        Acepto términos y condiciones
-    </label>
+            <div class="campo ancho">
 
-    <p>Sexo:</p>
-    <input type="radio" name="sexo" value="M"> Masculino
-    <input type="radio" name="sexo" value="F"> Femenino
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Ingrese su nombre">
 
-    <label>Plan:</label>
-    <select id="plan">
-        <option>Básico</option>
-        <option>Premium</option>
-        <option>VIP</option>
-    </select>
+            </div>
 
-    <label>Actividades:</label>
-    <select multiple id="actividades">
-        <option>Pesas</option>
-        <option>Cardio</option>
-        <option>Crossfit</option>
-    </select>
+            <div class="campo ancho">
 
-    <label>Ciudad:</label>
-    <input list="ciudades" id="ciudad">
-    <datalist id="ciudades">
-        <option value="Medellín">
-        <option value="Bogotá">
-        <option value="Cali">
-    </datalist>
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" placeholder="ejemplo@correo.com">
 
-    <label>Color favorito:</label>
-    <input type="color" id="color">
+            </div>
 
-    <label>Foto:</label>
-    <input type="file" id="foto">
+            <div class="campo ancho">
 
-    <label>Observaciones:</label>
-    <textarea id="observaciones"></textarea>
+                <label for="password">Contraseña</label>
+                <input type="password" id="password">
 
-    <button type="submit">Registrar</button>
-</form>
+            </div>
 
-<script src="validacion_form.js"></script>
+            <div class="campo">
+
+                <label for="edad">Edad</label>
+                <input type="number" id="edad">
+
+            </div>
+
+            <div class="campo">
+
+                <label for="energia">Nivel de energía</label>
+                <input type="range" id="energia" min="0" max="100">
+
+            </div>
+
+            <div class="campo">
+
+                <label for="fecha">Fecha de inscripción</label>
+                <input type="date" id="fecha">
+
+            </div>
+
+            <div class="campo">
+
+                <label for="ciudad">Ciudad</label>
+
+                <input list="ciudades" id="ciudad">
+
+                <datalist id="ciudades">
+                    <option value="Medellín">
+                    <option value="Bogotá">
+                    <option value="Cali">
+                </datalist>
+
+            </div>
+
+            <div class="campo">
+
+                <label>Sexo</label>
+
+                <div class="radio">
+
+                    <label>
+                        <input type="radio" name="sexo" value="M">
+                        Masculino
+                    </label>
+
+                    <label>
+                        <input type="radio" name="sexo" value="F">
+                        Femenino
+                    </label>
+
+                </div>
+
+            </div>
+
+            <div class="campo">
+
+                <label for="plan">Plan</label>
+
+                <select id="plan">
+
+                    <option>Básico</option>
+                    <option>Premium</option>
+                    <option>VIP</option>
+
+                </select>
+
+            </div>
+
+            <div class="campo ancho">
+
+                <label for="actividades">Actividades</label>
+
+                <select multiple id="actividades">
+
+                    <option>Pesas</option>
+                    <option>Cardio</option>
+                    <option>Crossfit</option>
+
+                </select>
+
+            </div>
+
+            <div class="campo">
+
+                <label for="color">Color favorito</label>
+                <input type="color" id="color">
+
+            </div>
+
+            <div class="campo">
+
+                <label for="foto">Foto</label>
+                <input type="file" id="foto">
+
+            </div>
+
+            <div class="campo ancho">
+
+                <label for="observaciones">Observaciones</label>
+
+                <textarea id="observaciones" rows="5"></textarea>
+
+            </div>
+
+            <div class="campo ancho check">
+
+                <label>
+
+                    <input type="checkbox" id="terminos">
+
+                    Acepto los términos y condiciones
+
+                </label>
+
+            </div>
+
+            <button type="submit">
+
+                Registrar Cliente
+
+            </button>
+
+        </form>
+
+    </main>
+
+    <script src="validacion_form.js"></script>
+
 </body>
+
 </html>
